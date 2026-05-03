@@ -1,10 +1,10 @@
 <div align="center">
 
-![ByteTerminal Banner](banner.gif)
+![ByteTerminal Banner](GIFS/banner.gif)
 
 <br/>
 
-![Byte Robot](byte_robot.gif)
+![Byte Robot](GIFS/byte_robot.gif)
 
 **A cyberpunk IT assistant that lives in your browser.**
 Scripts · Troubleshooting · Networking · Local AI · Web Search
@@ -28,7 +28,7 @@ ByteTerminal is a **single HTML file** that runs in any browser with no installa
 
 ## ✨ Features
 
-![Features](features.gif)
+![Features](GIFS/features.gif)
 
 | Feature | Description |
 |---|---|
